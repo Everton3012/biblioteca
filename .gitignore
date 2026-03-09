@@ -1,0 +1,42 @@
+# Compiled object files
+*.o
+*.obj
+
+# Compiled dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Compiled static libraries
+*.lib
+*.a
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Debug files
+*.dSYM/
+*.pdb
+*.ilk
+*.tmp
+*.log
+
+# Build directories
+build/
+bin/
+out/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.suo
+*.njsproj
+*.sln
+*.vcxproj
+*.vcxproj.filters
+
+# OS generated files
+.DS_Store
+Thumbs.db
